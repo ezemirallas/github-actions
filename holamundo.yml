@@ -1,6 +1,5 @@
 name: Hola Mundo
 on: push
-
 jobs:
   hola_mundo:
     runs-on: ubuntu-latest
@@ -15,5 +14,3 @@ jobs:
         run: pwd
       - name: Mostrar contenido del directorio
         run: ls -la
-      - name: Mostrar variables de entorno
-        run: env
