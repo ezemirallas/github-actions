@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Saludar
-        run: echo "Hola Ezequiel"
+        run: echo "Hola Eze"
       - name: Fecha y hora
         run: date
       - name: Usuario actual
