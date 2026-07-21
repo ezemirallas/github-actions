@@ -8,3 +8,5 @@ jobs:
         run: echo "Hola Eze"
       - name: Fecha y hora
         run: date
+      - name: Mostrar contenido del directorio
+        run: ls -la
