@@ -12,5 +12,4 @@ jobs:
         run: whoami
       - name: Mostrar directorio actual
         run: pwd
-      - name: Mostrar contenido del directorio
-        run: ls -la
+  
