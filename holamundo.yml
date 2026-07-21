@@ -7,7 +7,7 @@ jobs:
     steps:
       - name: Saludar
         run: echo "Hola Ezequiel"
-      - name: Fecha y hora"
+      - name: Fecha y hora
         run: date
       - name: Usuario actual
         run: whoami
