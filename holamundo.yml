@@ -8,5 +8,3 @@ jobs:
         run: echo "Hola Eze"
       - name: Fecha y hora
         run: date
-      - name: Mostrar directorio actual
-        run: pwd
