@@ -8,5 +8,7 @@ jobs:
         run: echo "Hola Eze"
       - name: Fecha y hora
         run: date
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
       - name: Mostrar contenido del directorio
         run: ls -la
